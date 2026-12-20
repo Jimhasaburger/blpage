@@ -29,6 +29,10 @@ body {
   );
 }
 
+a {
+  color: blue;
+}
+
 @font-face {
   font-family: "mojangles";
   src: url("mojangles.ttf") format("truetype");
@@ -161,15 +165,5 @@ a:focus-visible {
 @media (max-width: 450px) {
   .actions {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
   }
 }
