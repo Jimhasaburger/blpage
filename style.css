@@ -15,6 +15,21 @@ body {
   background-image: linear-gradient(to right, #1a1919, #424242);
 }
 
+/* 1. Define the custom font */
+@font-face {
+  font-family: 'mojangles';
+  src: url('Mojangles.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. Apply it to your elements */
+body {
+  font-family: 'mojangles', sans-serif;
+}
+
+
 #small {
   font-size: smaller;
   color: gray;
