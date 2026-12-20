@@ -75,6 +75,14 @@ body::-webkit-scrollbar {
   display: none;
 }
 
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+  max-width: 1000px;
+}
+
 @keyframes slidePageFromLeft {
   0% {
     transform: translateX(-100vw);
