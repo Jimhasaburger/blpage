@@ -37,20 +37,23 @@ body {
 
 button {
   display: block;
-  margin-top: 10px;
-  min-width: 3.5rem;
-  padding: 0.75rem 1.25rem;
-  font-size: 1.5rem;
+  width: 100%;
+  min-width: 0;
+  margin-top: 0;
+  padding: 1rem;
+  font-size: 1.3rem;
   font-family: inherit;
   border: none;
+  border-radius: 8px;
   background: #1d4ed8;
   color: #fff;
   cursor: pointer;
-  transition: background 0.15s, transform 0.1s;
+  transition: background 0.15s, transform 0.15s;
 }
 
 button:hover {
   background: #1e40af;
+  transform: translateY(-3px);
 }
 
 h1 {
